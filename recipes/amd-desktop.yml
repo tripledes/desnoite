@@ -19,9 +19,16 @@ modules:
         - media.emby.client.beta
         - mesa-va-drivers-freeworld
         - nvtop
-        - ollama
+        - ramalama
         - openrgb
         - steam-devices
+        - gamemode
+        - gamemode.i686
+        - mangohud
+        - mangohud.i686
+        - gamescope
+        - vulkan-tools
+        - goverlay
   - type: default-flatpaks
     configurations:
       - notify: false
