@@ -2,6 +2,8 @@
 # yaml-language-server: $schema=https://schema.blue-build.org/module-v1.json
 type: dnf
 repos:
+  enable:
+    - fedora-cisco-openh264
   files:
     - vscode.repo
   nonfree: rpmfusion
@@ -31,7 +33,6 @@ install:
     - mediawriter
     - mock
     - neovim
-    - okular
     - powertop
     - ripgrep
     - s-tui

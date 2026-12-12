@@ -20,6 +20,7 @@ configurations:
       - org.kde.elisa
       - org.kde.kamoso
       - org.kde.kdenlive
+      - org.kde.okular
       - org.keepassxc.KeePassXC
       - org.libreoffice.LibreOffice
       - org.mozilla.firefox
