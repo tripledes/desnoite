@@ -10,6 +10,8 @@ image-version: 45
 modules:
   - from-file: common-base.yml
   - type: dnf
+    repos:
+      nonfree: rpmfusion
     install:
       packages:
         - intel-media-driver
@@ -24,4 +26,3 @@ modules:
       enabled:
         - tlp.service
         - tlp-pd.service
-  - type: signing

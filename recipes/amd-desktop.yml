@@ -11,6 +11,7 @@ modules:
   - from-file: common-base.yml
   - type: dnf
     repos:
+      nonfree: rpmfusion
       files:
         - emby.repo
         - emby-beta.repo
