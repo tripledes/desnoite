@@ -17,19 +17,20 @@ modules:
         - emby-beta.repo
     install:
       packages:
-        - media.emby.client.beta
-        - mesa-va-drivers-freeworld
-        - nvtop
-        - ramalama
-        - openrgb
-        - steam-devices
         - gamemode
         - gamemode.i686
+        - gamescope
+        - goverlay
         - mangohud
         - mangohud.i686
-        - gamescope
+        - media.emby.client.beta
+        - mesa-va-drivers-freeworld
+        - ntsync-autoload
+        - nvtop
+        - openrgb
+        - ramalama
+        - steam-devices
         - vulkan-tools
-        - goverlay
   - type: default-flatpaks
     configurations:
       - notify: false
